@@ -47,7 +47,7 @@
     "@commitlint/format": "^21.2.3",
     "@commitlint/lint": "^21.2.4",
     "execa": "catalog:",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "settingz": "catalog:"
   },
   "engines": {

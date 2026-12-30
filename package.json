@@ -18,7 +18,7 @@
   "scripts": {
     "fmt:prettier": "prettier -w .",
     "lint:eslint": "eslint . --quiet --fix --concurrency=auto",
-    "lint:staged": "nice-move lint staged",
+    "lint:staged": "nice-move lint staged --hide-all --no-concurrent",
     "lint:stylelint": "stylelint --quiet --fix '**/*.{vue,css,scss,less}'",
     "lint:type": "tsc -p tsconfig.json",
     "lint:version": "syncpack lint",

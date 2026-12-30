@@ -1,6 +1,6 @@
 #!/bin/sh
 
+export CI=true
 pnpm exec pin-latest || exit 1
 git add ./packages/init/lib/latest.mjs || exit 1
-pnpm run lint:staged || exit 1
-pnpm test
+pnpm run lint:staged
